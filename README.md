@@ -46,3 +46,32 @@ flowchart LR
     C --> D["Publish the schedule"]
     D --> E["View the calendar"]
 ```
+
+## Development overview
+
+The project was designed for a university scheduling workflow where classes, monitoring sessions, and institutional activities share the same rooms. The central design question was how to make occupancy easy to check while giving each request a clear outcome.
+
+| Area of development | What it brought to the project |
+| --- | --- |
+| Room availability | A calendar view that brings academic sessions and reservations together, with room service status and available software alongside it. |
+| Reservations | Separate workflows for academic requests, institutional activities, and tutoring sessions, with a review outcome users can follow. |
+| Semester planning | A weekly schedule that can be prepared as a draft or imported from a spreadsheet, with a preview of conflicts before publication. |
+| Room and resource management | A catalog that connects rooms with their available software and records service changes that affect planning. |
+| User handover | Role-specific guides with screenshots, practice exercises, and answers to common questions. |
+
+## How the design handles changes
+
+- **Preview before publishing.** A draft semester schedule gives the person planning it an opportunity to review overlaps before it appears on the shared calendar.
+- **Check availability when plans change.** A room can become unavailable between an initial search and a later decision. The application checks availability again at key steps, such as approving a reservation or moving an existing one.
+- **Keep the outcome visible.** A request may include several room or time slots. Its details let users check the outcome of each item independently.
+- **Allow for room outages.** A maintenance period can affect classes and reservations. The scheduling workflow includes an impact review so those changes can be assessed before they are applied.
+
+## Testing approach
+
+Automated tests cover representative workflows such as submitting and reviewing requests, detecting scheduling conflicts, and previewing semester imports. Backend integration tests use an isolated PostgreSQL database. Frontend tests cover interactions such as room selection, draft editing, and confirmation. The project also tested database backup and restoration in an isolated environment.
+
+## Example use case
+
+A coordinator needs a computer room for an academic activity. They check the calendar and available software, select a suitable slot, and submit a request. Once the request is reviewed, they can check the result in the same system.
+
+For semester planning, a coordinator can prepare a weekly schedule, preview its impact on room calendars, resolve conflicts, and publish the reviewed schedule.
