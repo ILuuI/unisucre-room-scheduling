@@ -1,11 +1,11 @@
 <h1 align="center">Salas Unisucre</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Language: Python">
-  <img src="https://img.shields.io/badge/Backend-FastAPI-00796B?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="Backend: FastAPI">
-  <img src="https://img.shields.io/badge/Database-PostgreSQL-4169A1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="Database: PostgreSQL">
-  <img src="https://img.shields.io/badge/Templates-Jinja2-9C2020?style=flat-square&amp;logo=jinja&amp;logoColor=white" alt="Templates: Jinja2">
-  <img src="https://img.shields.io/badge/Deployment-Docker%20Compose-1767A6?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Deployment: Docker Compose">
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Language: Python" width="104">
+  <img src="https://img.shields.io/badge/Backend-FastAPI-00796B?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="Backend: FastAPI" width="101">
+  <img src="https://img.shields.io/badge/Database-PostgreSQL-4169A1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="Database: PostgreSQL" width="122">
+  <img src="https://img.shields.io/badge/Templates-Jinja2-9C2020?style=flat-square&amp;logo=jinja&amp;logoColor=white" alt="Templates: Jinja2" width="102">
+  <img src="https://img.shields.io/badge/Deployment-Docker%20Compose-1767A6?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Deployment: Docker Compose" width="159">
 </p>
 
 <p align="center"><strong>University of Sucre</strong></p>
