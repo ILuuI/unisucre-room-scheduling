@@ -16,7 +16,7 @@
   <a href="#main-workflows">Workflows</a>
 </p>
 
-Salas Unisucre is a web application for academic room scheduling and reservations at the University of Sucre. It brings room availability, reservation requests, and semester schedules together in a shared calendar.
+Salas Unisucre is a web application for academic room scheduling and reservations at the University of Sucre. It brings room availability, reservation requests, and semester schedules together in a shared calendar. This replaces manual coordination in Excel with a shared view of when rooms are free.
 
 **Developed and documented by Lucas Rivadeneira Zarza.**
 
