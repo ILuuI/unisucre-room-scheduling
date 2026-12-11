@@ -1,4 +1,20 @@
-# Salas Unisucre
+<h1 align="center">Salas Unisucre</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-00796B?logo=fastapi&amp;logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169A1?logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Jinja2-9C2020?logo=jinja&amp;logoColor=white" alt="Jinja2">
+  <img src="https://img.shields.io/badge/Docker%20Compose-1767A6?logo=docker&amp;logoColor=white" alt="Docker Compose">
+</p>
+
+<p align="center"><strong>University of Sucre</strong></p>
+
+<p align="center">
+  <a href="#demo-views">View the demos</a> ·
+  <a href="#technology-stack-and-architecture">Architecture</a> ·
+  <a href="#main-workflows">Workflows</a>
+</p>
 
 Salas Unisucre is a web application for academic room scheduling and reservations at the University of Sucre. It brings room availability, reservation requests, and semester schedules together in a shared calendar.
 
