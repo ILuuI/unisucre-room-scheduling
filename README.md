@@ -47,6 +47,22 @@ flowchart LR
     D --> E["View the calendar"]
 ```
 
+## Demo views
+
+These English-language recreations illustrate two screens from Salas Unisucre using fictional rooms, activities, and dates.
+
+### Room calendar
+
+The agenda brings classes and reservations into one view and shows which reservations are pending or confirmed.
+
+![Demo agenda for Room A with a class, a confirmed reservation, and a pending reservation](https://github.com/user-attachments/assets/dfd6174b-a7b7-49eb-a191-e6132a6461fd)
+
+### Reservation conflict preview
+
+The request summary identifies an existing reservation that overlaps with the requested time slot.
+
+![Demo request summary showing a time conflict with an existing reservation](https://github.com/user-attachments/assets/c915417a-ac58-4df0-a93d-ef2f99efc97c)
+
 ## Development overview
 
 The project was designed for a university scheduling workflow where classes, monitoring sessions, and institutional activities share the same rooms. The central design question was how to make occupancy easy to check while giving each request a clear outcome.
