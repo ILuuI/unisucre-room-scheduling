@@ -49,7 +49,7 @@ flowchart LR
 
 ## Demo views
 
-These English-language recreations illustrate two screens from Salas Unisucre using fictional rooms, activities, and dates.
+These English-language recreations illustrate three screens from Salas Unisucre using fictional rooms, activities, and dates.
 
 ### Room calendar
 
@@ -62,6 +62,12 @@ The agenda brings classes and reservations into one view and shows which reserva
 The request summary identifies an existing reservation that overlaps with the requested time slot.
 
 ![Demo request summary showing a time conflict with an existing reservation](https://github.com/user-attachments/assets/c915417a-ac58-4df0-a93d-ef2f99efc97c)
+
+### Semester schedule import preview
+
+Before applying an import, the preview summarizes the weekly classes in the file, the sessions generated for the selected dates, and how many are new or already scheduled.
+
+![Demo semester import preview showing 72 generated sessions, 64 new and 8 already scheduled](https://github.com/user-attachments/assets/27b763f5-c1f8-4ec8-beaa-c6d00d491430)
 
 ## Development overview
 
